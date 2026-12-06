@@ -1,17 +1,17 @@
 {
-  "version": "0.10.0",
+  "version": "0.12.0",
   "description": "Keyboard-first terminal database client for PostgreSQL, MySQL, SQLite, Turso, and Cloudflare D1.",
   "homepage": "https://dbterm.shreyam1008.com.np/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/shreyam1008/dbterm/releases/download/v0.10.0/dbterm-windows-amd64.exe",
-      "hash": "5740efc0774fc0b66bf5d2c515df536c5b8795d3b1a135f7552d79ae3832256d",
+      "url": "https://github.com/shreyam1008/dbterm/releases/download/v0.12.0/dbterm-windows-amd64.exe",
+      "hash": "3f0247df29770d3bbfdbb8ec61d6f9fdabf73d43642d6a3dfe6e364f0efc6e68",
       "bin": [["dbterm-windows-amd64.exe", "dbterm"]]
     },
     "arm64": {
-      "url": "https://github.com/shreyam1008/dbterm/releases/download/v0.10.0/dbterm-windows-arm64.exe",
-      "hash": "8053d5d8e024872c58e71a792216661bd06ca3c645d43f8089aefa645e94a5a1",
+      "url": "https://github.com/shreyam1008/dbterm/releases/download/v0.12.0/dbterm-windows-arm64.exe",
+      "hash": "8813a3323e07a96fe99949203b7392c0a5f5d37c1de428701e32cf87c24bf077",
       "bin": [["dbterm-windows-arm64.exe", "dbterm"]]
     }
   },
