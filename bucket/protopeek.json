@@ -1,21 +1,21 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Local protocol and network workbench with gRPC, HTTP, WebSocket/SSE, Capn Proto, socket evidence, and resumable downloads.",
   "homepage": "https://protopeek.shreyam1008.com.np/",
   "license": "MIT",
   "depends": "aria2",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.7.0/protopeek_0.7.0_windows_x86_64.zip",
-      "hash": "4423f471bd7fd6b675ceca157468753d4c8fb69b1303cda166dcbbc9913cf90d"
+      "url": "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.8.0/protopeek_0.8.0_windows_x86_64.zip",
+      "hash": "74dcb51973af6af082fd516794586b072cea3c006b4fa504f077260770c2a93d"
     },
     "arm64": {
-      "url": "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.7.0/protopeek_0.7.0_windows_arm64.zip",
-      "hash": "3b0a224dd21824eac81821efbdfc67149c322f0888ea53153029cbea6cef6b72"
+      "url": "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.8.0/protopeek_0.8.0_windows_arm64.zip",
+      "hash": "30549be5c10d83b66ecc49d373938401f75a41a4ea140ead74a3686f1776b901"
     },
     "32bit": {
-      "url": "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.7.0/protopeek_0.7.0_windows_x86_32.zip",
-      "hash": "7e87edb85d2c338e052a603883ea0167dc4937d93dbcd33a684e2ef0c631b2b5"
+      "url": "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.8.0/protopeek_0.8.0_windows_x86_32.zip",
+      "hash": "79186e473da8fe56f48b546ecdbf424d19b6f808a27e5b521ef708b667609467"
     }
   },
   "bin": [
