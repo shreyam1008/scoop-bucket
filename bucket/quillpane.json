@@ -1,12 +1,12 @@
 {
-  "version": "0.15.5",
+  "version": "0.15.6",
   "description": "Quillpane is a native Markdown notepad and task planner with local files, boards, tags and a calendar. No bundled browser engine or cloud account.",
   "homepage": "https://quillpane.shreyam1008.com.np/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/shreyam1008/markpad/releases/download/v0.15.5/markpad-setup.exe",
-      "hash": "c5971d2eb6c0338557175a10187827965f5d224b4fbf5892321afa0059374243"
+      "url": "https://github.com/shreyam1008/markpad/releases/download/v0.15.6/markpad-setup.exe",
+      "hash": "73ad02477ffc933089b38ff47cf071bf39a287e93ff175c852ebac42a3d5bd7f"
     }
   },
   "installer": {
